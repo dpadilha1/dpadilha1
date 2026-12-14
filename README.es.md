@@ -2,13 +2,13 @@
 
 # Diego Riviere Padilha
 
-Fundador, **RA** (RA Performance · RA Studios · RA Education) · Construyendo **Vivers de Cardedeu BOS** (vivero familiar) · São Paulo · Nueva York · Barcelona
+Fundador, **RA** (RA Performance · fala.ai · RA Education) · Construyendo **Vivers de Cardedeu BOS** (vivero familiar) · São Paulo · Nueva York · Barcelona
 
 Formación en finanzas (finanzas estructuradas CMBS en Moody's), ahora construyendo IA práctica para personas, empresas y atletas en Brasil y España, como proyectos paralelos en mi tiempo libre. Llevo el ciclo completo: arquitectura, código y QC.
 
 > **RA es un proyecto personal. Todo lo que hay aquí se hace en mi tiempo libre.**
 
-[rastudios.com.br](https://rastudios.com.br) · [LinkedIn](https://linkedin.com/in/diegopadilha/) · diego.padilha2000@gmail.com
+[@usefala.ai](https://instagram.com/usefala.ai) · [LinkedIn](https://linkedin.com/in/diegopadilha/) · diego.padilha2000@gmail.com
 
 ---
 
@@ -17,10 +17,10 @@ Formación en finanzas (finanzas estructuradas CMBS en Moody's), ahora construye
 ### RA · 2026 – actual
 Mi proyecto personal, con tres brazos. El mismo método en todos: primero la spec, QC antes de entregar, y llevo el ciclo completo (arquitectura, código, QC).
 
-**RA Studios — Desarrollo e implementación de agentes de voz y WhatsApp para empresas**
+**fala.ai — Desarrollo e implementación de agentes de voz y WhatsApp para empresas**
 
-- **Trabajos anteriores:** RA One y Vivers BOS fueron diseñados por RA Studios (ver sus secciones).
-- **Estado:** [rastudios.com.br](https://rastudios.com.br) · [@rastudios_br](https://instagram.com/rastudios_br) (Instagram)
+- **Trabajos anteriores:** RA One y Vivers BOS fueron diseñados por fala.ai (ver sus secciones).
+- **Estado:** [@usefala.ai](https://instagram.com/usefala.ai) (Instagram)
 
 **RA Performance — rendimiento de personas y de negocios**
 Apps construidas en torno al entrenamiento y el coaching.
